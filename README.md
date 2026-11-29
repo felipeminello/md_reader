@@ -103,6 +103,7 @@ md_reader/
 ├── tool/                               # Dev scripts
 │   ├── appstore.sh                     # Builds the macOS .pkg and uploads it to App Store Connect (TestFlight / App Store)
 │   ├── generate_app_icons.py           # Renders the Windows .ico and macOS AppIcon PNGs (Pillow + NumPy)
+│   ├── install_macos.sh                # Builds the macOS release and installs MarkDown Reader.app into /Applications
 │   └── package_portable.ps1            # Packs the Windows release into a single self-extracting .exe
 ├── tools/                              # Local WiX v3 binaries (downloaded; not source)
 ├── analysis_options.yaml               # Lint rules (flutter_lints)
